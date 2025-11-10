@@ -1,0 +1,12 @@
+com\des\hostel\dto\ComplaintStatusUpdateRequest.class
+com\des\hostel\dto\ComplaintResponse.class
+com\des\hostel\store\InMemoryStore.class
+com\des\hostel\dto\ComplaintRequest.class
+com\des\hostel\model\Complaint.class
+com\des\hostel\controller\AuthController.class
+com\des\hostel\dto\StudentLoginRequest.class
+com\des\hostel\config\CorsConfig.class
+com\des\hostel\controller\ComplaintController.class
+com\des\hostel\model\Complaint$Status.class
+com\des\hostel\dto\AdminLoginRequest.class
+com\des\hostel\HostelBackendApplication.class
