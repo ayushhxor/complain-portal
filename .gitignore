@@ -1,0 +1,16 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore build/output
+out/
+dist/
+build/
+
+# Ignore system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignore logs and temp
+*.log
+*.tmp
